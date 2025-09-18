@@ -5,6 +5,7 @@ import '../widgets/station_status_card.dart';
 import '../models/station_model.dart';
 import '../models/alert_model.dart';
 import 'alerts_screen.dart';
+import 'map_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -359,6 +360,19 @@ class _HeroSection extends StatelessWidget {
             'Revolutionary groundwater monitoring system integrating 5,260 DWLR stations across India.\nReal-time water resource evaluation for sustainable management.',
             textAlign: TextAlign.center,
             style: Theme.of(context).textTheme.bodyLarge,
+          ),
+          const SizedBox(height: 16),
+          SizedBox(
+            width: 220,
+            child: FilledButton.icon(
+              icon: const Icon(Icons.map),
+              label: const Text('Open Map'),
+              onPressed: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(builder: (_) => const MapScreen()),
+                );
+              },
+            ),
           ),
         ],
       ),
