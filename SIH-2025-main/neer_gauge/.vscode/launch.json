@@ -1,0 +1,36 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "neer_gauge",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "cwd": "${workspaceFolder}/neer_gauge"
+        },
+        {
+            "name": "neer_gauge (Windows)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "cwd": "${workspaceFolder}/neer_gauge",
+            "args": ["-d", "windows"]
+        },
+        {
+            "name": "neer_gauge (Web)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "cwd": "${workspaceFolder}/neer_gauge",
+            "args": ["-d", "web-server"]
+        },
+        {
+            "name": "neer_gauge (Profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "cwd": "${workspaceFolder}/neer_gauge",
+            "flutterMode": "profile"
+        }
+    ]
+}
